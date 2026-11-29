@@ -1,0 +1,90 @@
+//
+// !!! WARNING !!! AUTO-GENERATED FILE!
+// PLEASE DO NOT MODIFY IT AND USE "platformio.ini":
+// https://docs.platformio.org/page/projectconf/section_env_build.html#build-flags
+//
+{
+    "configurations": [
+        {
+            "name": "PlatformIO",
+            "includePath": [
+                "/home/jordan/Arduino/mySketches/silver-dollar-attiny1604/include",
+                "/home/jordan/Arduino/mySketches/silver-dollar-attiny1604/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/cores/megatinycore/api/deprecated",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/cores/megatinycore",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/variants/txy4",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Comparator/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/EEPROM/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Event/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Logic/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Optiboot_flasher/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/PTC/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/SD/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/SPI/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Servo/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Servo_megaTinyCore/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/SoftwareSerial/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/USERSIG/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Wire/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/megaTinyCore/src",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/tinyNeoPixel",
+                "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/tinyNeoPixel_Static",
+                ""
+            ],
+            "browse": {
+                "limitSymbolsToIncludedHeaders": true,
+                "path": [
+                    "/home/jordan/Arduino/mySketches/silver-dollar-attiny1604/include",
+                    "/home/jordan/Arduino/mySketches/silver-dollar-attiny1604/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/cores/megatinycore/api/deprecated",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/cores/megatinycore",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/variants/txy4",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Comparator/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/EEPROM/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Event/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Logic/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Optiboot_flasher/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/PTC/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/SD/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/SPI/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Servo/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Servo_megaTinyCore/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/SoftwareSerial/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/USERSIG/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/Wire/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/megaTinyCore/src",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/tinyNeoPixel",
+                    "/home/jordan/.platformio/packages/framework-arduino-megaavr-megatinycore/libraries/tinyNeoPixel_Static",
+                    ""
+                ]
+            },
+            "defines": [
+                "PLATFORMIO=60200",
+                "ARDUINO_attinyxy4",
+                "UARTBAUD5V",
+                "MILLIS_USE_TIMERNONE",
+                "F_CPU=5000000L",
+                "ARDUINO_ARCH_MEGAAVR",
+                "ARDUINO=10808",
+                "CLOCK_SOURCE=0",
+                "MEGATINYCORE=\"2.6.10+sha.4d0d756\"",
+                "MEGATINYCORE_MAJOR=2UL",
+                "MEGATINYCORE_MINOR=6UL",
+                "MEGATINYCORE_PATCH=10UL",
+                "MEGATINYCORE_RELEASED=1",
+                "CORE_ATTACH_ALL",
+                "TWI_MORS",
+                ""
+            ],
+            "cStandard": "gnu11",
+            "cppStandard": "gnu++17",
+            "compilerPath": "/home/jordan/.platformio/packages/toolchain-atmelavr/bin/avr-gcc",
+            "compilerArgs": [
+                "-mmcu=attiny1604",
+                "-mrelax",
+                ""
+            ]
+        }
+    ],
+    "version": 4
+}
